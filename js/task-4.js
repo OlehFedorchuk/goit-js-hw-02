@@ -1,4 +1,5 @@
 // Доставка товару
+
 function getShippingCost(country) {
   let price;
   switch (country) {
