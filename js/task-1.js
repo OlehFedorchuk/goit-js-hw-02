@@ -1,3 +1,5 @@
+// Замовлення дроїдів
+
 function makeTransaction(quantity, pricePerDroid, customerCredits) {
   const totalOrderAmount = pricePerDroid * quantity;
   if (totalOrderAmount <= customerCredits) {

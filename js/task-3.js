@@ -1,3 +1,5 @@
+// Перевірка спаму
+
 function checkForSpam(message) {
   if (
     message.toLowerCase().includes('spam') ||
